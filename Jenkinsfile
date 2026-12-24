@@ -17,6 +17,7 @@ pipeline {
 
         stage('Run Application') {
             steps {
+                echo 'running the application'
                 sh 'java -cp target/classes com.example.App'
             }
         }
