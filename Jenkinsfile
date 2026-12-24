@@ -20,6 +20,9 @@ pipeline {
                 sh 'java -cp target/classes com.example.App'
             }
         }
-
+        stage('Test the application'){
+              steps{
+                  sh 'mvn test'
+              }
     }
 }
