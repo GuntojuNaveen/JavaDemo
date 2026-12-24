@@ -22,6 +22,7 @@ pipeline {
         }
         stage('Test the application'){
               steps{
+                  echo 'testing the code'
                   sh 'mvn test'
               }
     }
