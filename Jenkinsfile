@@ -11,6 +11,7 @@ pipeline {
 
         stage('Build Application') {
             steps {
+                sh 'Building the application'
                 sh 'mvn clean package'
             }
         }
